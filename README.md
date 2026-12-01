@@ -195,11 +195,11 @@ python -m pytest tests/
 If you use this code, please cite the accompanying paper:
 
 ```bibtex
-@article{beltranlopez2026narrative,
-  title   = {Adaptive LLM-Driven Honeypots vs. LLM-Driven Attackers: Does Narrative Coherence Improve Deception?},
-  author  = {Beltr{\'a}n-L{\'o}pez, Pedro and Gonzalez Jimenez, Raul and Gil P{\'e}rez, Manuel and Nespoli, Pantaleone},
-  year    = {2026},
-  note    = {Under review}
+@article{beltran2026adaptive,
+  title={Adaptive LLM-Driven Honeypots vs. LLM-Driven Attackers: Does Narrative Coherence Improve Deception?},
+  author={Beltr{\'a}n-L{\'o}pez, Pedro and Jimenez, Raul Gonzalez and Maddaloni, Dario and P{\'e}rez, Manuel Gil and Nespoli, Pantaleone},
+  journal={arXiv preprint arXiv:2611.22589},
+  year={2026}
 }
 ```
 
